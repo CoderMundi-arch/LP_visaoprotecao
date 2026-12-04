@@ -1,0 +1,7 @@
+# PRÉVIA COMERCIAL — indexação bloqueada até autorização do cliente.
+# Para produção, troque por:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://SEU-DOMINIO/sitemap.xml
+User-agent: *
+Disallow: /
