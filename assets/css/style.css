@@ -197,7 +197,7 @@ h3{font-family:var(--f-display);font-weight:620;font-stretch:104%;letter-spacing
 
 /* Veículos */
 .vehicles{background:var(--cream)}
-.vehicles__grid{display:grid;grid-template-columns:1fr 1fr .78fr;gap:var(--gap)}
+.vehicles__grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
 .vcard{display:flex;flex-direction:column;border-radius:var(--r-lg);background:var(--paper);overflow:hidden;border:1px solid var(--line);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .vcard:hover{transform:translateY(-2px);box-shadow:0 26px 50px -32px rgba(30,20,13,.45)}
 .vcard__media{aspect-ratio:5/4;border-radius:0}
@@ -412,9 +412,9 @@ h3{font-family:var(--f-display);font-weight:620;font-stretch:104%;letter-spacing
   .header__cta{margin-left:auto}
   .burger{margin-left:0}
   .vehicles__grid{grid-template-columns:1fr 1fr}
-  .vcard--plain{grid-column:span 2;flex-direction:row}
-  .vcard--plain .vcard__body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 24px}
-  .vcard--plain .vcard__body p{flex:1 1 320px}
+  .vcard--plain{grid-column:auto;flex-direction:column}
+  .vcard--plain .vcard__body{flex-direction:column;align-items:flex-start;gap:12px}
+  .vcard--plain .vcard__body p{flex:none}
   .vcard--plain .vcard__cta{margin-top:0;padding-top:0}
   .insta__grid{grid-template-columns:1fr 1fr}
   .footer__top{grid-template-columns:1fr 1fr}
