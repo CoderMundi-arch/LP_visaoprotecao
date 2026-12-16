@@ -14,7 +14,7 @@ window.VP_CONFIG = {
   assistencia24h: '0800 919 1111',
   email: 'sac@visaobeneficios.com.br',
   instagram: 'https://www.instagram.com/visao_protecao/',
-  areaAssociado: '',
+  areaAssociado: 'https://area-sistemas.hinova.com.br/sga/area/v5/login/',
   cotacaoUrl: 'https://cotacao.me/AGj7E5ON',
 
   /* MODO DEMONSTRAÇÃO
