@@ -563,3 +563,7 @@ h3{font-family:var(--f-display);font-weight:620;font-stretch:104%;letter-spacing
   .shield-art--quote{width:90vw;right:-30vw;top:24px;opacity:.12}
   .shield-art--about{width:70vw;right:-24vw;opacity:.1}
 }
+
+/* Área do associado: respiro entre descrição e CTA */
+#associado .quote__aside > .btn{margin-top:24px}
+@media (max-width:600px){#associado .quote__aside > .btn{margin-top:20px}}
