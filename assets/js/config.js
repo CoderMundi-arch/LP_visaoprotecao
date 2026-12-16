@@ -9,19 +9,20 @@ window.VP_CONFIG = {
 
   /* WhatsApp de cotação divulgado na bio do Instagram (wa.me/558009191111).
      O site oficial também lista o WhatsApp comercial (71) 98122-2290 — VALIDAR qual recebe cotações. */
-  whatsapp: '558009191111',
+  whatsapp: '5571981222290',
   whatsappComercial: '5571981222290',
   assistencia24h: '0800 919 1111',
   email: 'sac@visaobeneficios.com.br',
   instagram: 'https://www.instagram.com/visao_protecao/',
-  areaAssociado: 'https://visaobeneficios.com.br/',
+  areaAssociado: '',
+  cotacaoUrl: 'https://cotacao.me/AGj7E5ON',
 
   /* MODO DEMONSTRAÇÃO
      true  -> o simulador monta a mensagem e abre o WhatsApp SEM destinatário definido
               (nada chega à empresa). Um aviso fica visível no formulário.
      false -> abre a conversa com o número acima, com a mensagem preenchida
               (o envio continua sendo feito pelo próprio visitante). */
-  demoMode: true,
+  demoMode: false,
 
   /* Integrações futuras — deixar vazio até a contratação e autorização do cliente.
      Nenhum script de rastreamento é carregado enquanto estes campos estiverem vazios. */
