@@ -107,7 +107,7 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
         <li><a href="#como-funciona">Como funciona</a></li>
         <li><a href="#sobre">Sobre nós</a></li>
         <li><a href="#duvidas">Dúvidas</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a href="#associado">Associado</a></li>
       </ul>
     </nav>
     <a class="btn btn--gold btn--sm header__cta" href="#cotacao" data-track="cta_header">Solicitar cotação</a>
@@ -127,6 +127,8 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
     <a href="#sobre">Sobre nós</a>
     <a href="#duvidas">Dúvidas</a>
     <a href="#contato">Contato</a>
+    <a href="#associado">Área do associado</a>
+    <a href="#regulamentos">Regulamentos</a>
   </nav>
   <div class="menu__foot wrap">
     <a class="btn btn--gold btn--block" href="#cotacao">Solicitar minha cotação <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -203,7 +205,7 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
         <li><svg class="ic"><use href="#i-glass"/></svg> Proteção para vidros</li>
         <li><svg class="ic"><use href="#i-reserve"/></svg> Carro reserva</li>
         <li><svg class="ic"><use href="#i-pin"/></svg> Monitoramento pelo app</li>
-        <li><svg class="ic"><use href="#i-doc"/></svg> Área do associado on-line</li>
+        <li><svg class="ic"><use href="#i-doc"/></svg> <a href="#associado">Área do associado on-line</a></li>
       </ul>
       <a class="link-arrow" href="#cotacao" data-interest="Coberturas e benefícios">Cotar com essas proteções <svg class="ic"><use href="#i-arrow"/></svg></a>
     </div>
@@ -286,99 +288,21 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
   <div class="wrap quote__grid">
     <div class="quote__aside">
       <p class="eyebrow eyebrow--light"><span class="eyebrow__n">04</span>Cotação sem compromisso</p>
-      <h2 class="h2" data-split>Sua cotação em <em>cinco</em> passos rápidos.</h2>
-      <p class="quote__lead reveal">Preencha os dados do veículo e receba o atendimento de um especialista pelo WhatsApp. Esta é uma solicitação: valores e condições são apresentados pela equipe, de acordo com o seu perfil.</p>
+      <h2 class="h2" data-split>Sua cotação começa <em>aqui.</em></h2>
+      <p class="quote__lead reveal">Acesse o formulário oficial da Visão para solicitar sua cotação ou converse diretamente com a equipe comercial pelo WhatsApp.</p>
       <ul class="quote__points reveal">
-        <li><svg class="ic"><use href="#i-check"/></svg> Sem cadastro e sem senha</li>
-        <li><svg class="ic"><use href="#i-check"/></svg> Você revisa tudo antes de enviar</li>
-        <li><svg class="ic"><use href="#i-check"/></svg> Dados usados só para o retorno da cotação</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Cotação sem compromisso</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Formulário oficial da Visão</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Atendimento da equipe comercial</li>
       </ul>
     </div>
 
-    <div class="qform" data-quote>
-      <div class="qform__demo" data-demo-note hidden>
-        <svg class="ic"><use href="#i-shield"/></svg>
-        <span><strong>Modo demonstração.</strong> Nenhuma mensagem é enviada à empresa: ao final, o WhatsApp abre sem destinatário.</span>
-      </div>
-
-      <div class="qform__progress" aria-hidden="true">
-        <div class="qform__bar"><span data-bar></span></div>
-        <ol class="qform__steps">
-          <li class="is-active">Veículo</li><li>Dados</li><li>Local</li><li>Contato</li><li>Revisão</li>
-        </ol>
-      </div>
-      <p class="sr-only" aria-live="polite" data-step-status>Etapa 1 de 5: tipo de veículo</p>
-
-      <form novalidate data-quote-form>
-        <!-- Etapa 1 -->
-        <fieldset class="qstep is-active" data-step="1">
-          <legend class="qstep__title">Qual veículo você quer proteger?</legend>
-          <div class="choices">
-            <label class="choice"><input type="radio" name="tipo" value="Carro" required><span class="choice__box"><svg class="ic"><use href="#i-car"/></svg><strong>Carro</strong></span></label>
-            <label class="choice"><input type="radio" name="tipo" value="Moto"><span class="choice__box"><svg class="ic"><use href="#i-moto"/></svg><strong>Moto</strong></span></label>
-            <label class="choice"><input type="radio" name="tipo" value="Outro veículo"><span class="choice__box"><svg class="ic"><use href="#i-truck"/></svg><strong>Outro</strong></span></label>
-          </div>
-          <p class="field__error" data-error-for="tipo" hidden>Escolha um tipo de veículo para continuar.</p>
-        </fieldset>
-
-        <!-- Etapa 2 -->
-        <fieldset class="qstep" data-step="2" hidden>
-          <legend class="qstep__title">Conte um pouco sobre o veículo</legend>
-          <div class="fields">
-            <div class="field"><label for="f-marca">Marca</label><input id="f-marca" name="marca" type="text" list="marcas" autocomplete="off" placeholder="Ex.: Volkswagen" required><p class="field__error" hidden>Informe a marca.</p></div>
-            <div class="field"><label for="f-modelo">Modelo</label><input id="f-modelo" name="modelo" type="text" autocomplete="off" placeholder="Ex.: Polo 1.0" required><p class="field__error" hidden>Informe o modelo.</p></div>
-            <div class="field field--half"><label for="f-ano">Ano do modelo</label><select id="f-ano" name="ano" required><option value="">Selecione</option></select><p class="field__error" hidden>Selecione o ano.</p></div>
-          </div>
-          <datalist id="marcas"></datalist>
-        </fieldset>
-
-        <!-- Etapa 3 -->
-        <fieldset class="qstep" data-step="3" hidden>
-          <legend class="qstep__title">Onde o veículo circula?</legend>
-          <div class="fields">
-            <div class="field"><label for="f-cidade">Cidade</label><input id="f-cidade" name="cidade" type="text" list="cidades" autocomplete="address-level2" placeholder="Ex.: Salvador" required><p class="field__error" hidden>Informe a cidade.</p></div>
-            <div class="field field--half"><label for="f-uf">Estado</label><select id="f-uf" name="uf" autocomplete="address-level1" required></select><p class="field__error" hidden>Selecione o estado.</p></div>
-          </div>
-          <datalist id="cidades"></datalist>
-        </fieldset>
-
-        <!-- Etapa 4 -->
-        <fieldset class="qstep" data-step="4" hidden>
-          <legend class="qstep__title">Como podemos falar com você?</legend>
-          <div class="fields">
-            <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome completo" required><p class="field__error" hidden>Informe seu nome.</p></div>
-            <div class="field"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(71) 90000-0000" required data-mask="phone"><p class="field__error" hidden>Informe um WhatsApp com DDD.</p></div>
-          </div>
-          <label class="consent">
-            <input type="checkbox" name="consentimento" required>
-            <span>Concordo com o uso dos meus dados para receber o retorno desta cotação, conforme a <a href="privacidade.html">Política de Privacidade</a>.</span>
-          </label>
-          <p class="field__error" data-error-for="consentimento" hidden>É preciso concordar para continuar.</p>
-        </fieldset>
-
-        <!-- Etapa 5 -->
-        <fieldset class="qstep" data-step="5" hidden>
-          <legend class="qstep__title">Confira antes de enviar</legend>
-          <dl class="summary" data-summary></dl>
-          <div class="preview">
-            <p class="preview__label">Mensagem que será aberta no WhatsApp</p>
-            <pre class="preview__msg" data-preview></pre>
-          </div>
-        </fieldset>
-
-        <div class="qform__nav">
-          <button class="btn btn--line" type="button" data-prev hidden><svg class="ic ic--flip"><use href="#i-arrow"/></svg> Voltar</button>
-          <button class="btn btn--gold" type="button" data-next>Continuar <svg class="ic"><use href="#i-arrow"/></svg></button>
-          <button class="btn btn--gold" type="submit" data-submit hidden><svg class="ic"><use href="#i-whatsapp"/></svg> Enviar pelo WhatsApp</button>
-        </div>
-      </form>
-
-      <div class="qdone" data-done hidden tabindex="-1">
-        <span class="qdone__ic"><svg class="ic"><use href="#i-check"/></svg></span>
-        <h3>Solicitação pronta!</h3>
-        <p data-done-text>Abrimos o WhatsApp com a sua mensagem. Basta tocar em enviar para falar com a equipe.</p>
-        <button class="btn btn--line" type="button" data-restart>Fazer outra cotação</button>
-      </div>
+    <div class="qform" style="min-height:0;gap:22px">
+      <p class="eyebrow eyebrow--light">Formulário oficial</p>
+      <h3 class="h2" style="font-size:clamp(1.6rem,3vw,2.5rem)">Comece sua cotação agora.</h3>
+      <p>Informe os dados do seu veículo no formulário oficial da Visão e conheça as opções de proteção disponíveis.</p>
+      <a class="btn btn--gold btn--block" href="https://cotacao.me/AGj7E5ON" target="_blank" rel="noopener">Acessar formulário de cotação <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--line btn--block" href="https://wa.me/5571981222290" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg> Falar com o comercial</a>
     </div>
   </div>
 </section>
@@ -394,7 +318,7 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
       <p class="sec__intro reveal">Do primeiro contato à proteção ativa, um caminho simples e acompanhado pela equipe.</p>
     </div>
     <ol class="steps__list" data-steps>
-      <li class="step"><span class="step__n">01</span><span class="step__dot" aria-hidden="true"></span><h3>Solicite sua cotação</h3><p>Pelo simulador do site ou direto no WhatsApp, com os dados do veículo.</p></li>
+      <li class="step"><span class="step__n">01</span><span class="step__dot" aria-hidden="true"></span><h3>Solicite sua cotação</h3><p>Pelo formulário oficial ou direto no WhatsApp, com os dados do veículo.</p></li>
       <li class="step"><span class="step__n">02</span><span class="step__dot" aria-hidden="true"></span><h3>Converse com um especialista</h3><p>A equipe apresenta os planos, as coberturas e as condições para o seu perfil.</p></li>
       <li class="step"><span class="step__n">03</span><span class="step__dot" aria-hidden="true"></span><h3>Faça a vistoria</h3><p>On-line ou presencial, de acordo com a análise da associação.</p></li>
       <li class="step"><span class="step__n">04</span><span class="step__dot" aria-hidden="true"></span><h3>Conclua a adesão</h3><p>Com o termo de adesão assinado e as condições do regulamento aplicáveis.</p></li>
@@ -495,10 +419,10 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
       <a class="link-arrow reveal" data-wa="Olá! Conheci a Visão Proteção pelo site e tenho uma dúvida." href="#">Perguntar no WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="faq__list" data-faq>
-      <details class="qa"><summary>Como solicitar uma cotação?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Use o simulador desta página ou chame a equipe pelo WhatsApp. Você informa o tipo de veículo, marca, modelo, ano e cidade, e um especialista apresenta as opções disponíveis para o seu perfil.</p></div></details>
+      <details class="qa"><summary>Como solicitar uma cotação?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Acesse o formulário oficial de cotação ou chame a equipe pelo WhatsApp para conhecer as opções disponíveis para seu perfil.</p></div></details>
       <details class="qa"><summary>Proteção veicular é a mesma coisa que seguro?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Não. A Visão Proteção é uma associação mutualista: os associados dividem entre si os custos dos eventos previstos no regulamento, por meio do rateio. Antes de contratar, vale conhecer as diferenças e ler o regulamento com atenção.</p></div></details>
       <details class="qa"><summary>Como funciona a proteção?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Por meio do rateio mútuo entre os associados e de parcerias com empresas de rastreamento veicular. As coberturas seguem as regras do regulamento interno e do plano escolhido.</p></div></details>
-      <details class="qa"><summary>Quais veículos podem receber proteção?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Carros e motos de uso particular. Para outros tipos de veículo, envie os dados pelo simulador e a equipe informa se há opções disponíveis.</p></div></details>
+      <details class="qa"><summary>Quais veículos podem receber proteção?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Carros e motos de uso particular. Para outros tipos de veículo, envie os dados pelo formulário oficial e a equipe informa se há opções disponíveis.</p></div></details>
       <details class="qa"><summary>A assistência 24 horas funciona em todo o país?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Sim. A assistência 24 horas tem cobertura nacional e é acionada pelo 0800 919 1111. Os serviços disponíveis seguem o que está previsto no seu plano.</p></div></details>
       <details class="qa"><summary>Como é feita a vistoria?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>A vistoria pode ser on-line ou presencial, de acordo com a análise interna da associação.</p></div></details>
       <details class="qa"><summary>Existe cota de participação em caso de sinistro?<span class="qa__ic" aria-hidden="true"></span></summary><div class="qa__a"><p>Em casos de colisão, dano parcial ou perda total, pode haver cobrança de cota de participação, com valor definido no regulamento da associação. A equipe explica as regras do seu plano durante a cotação.</p></div></details>
@@ -527,6 +451,27 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
 </main>
 
 <!-- 14 · FOOTER -->
+<section class="sec quote" id="associado">
+  <div class="wrap quote__grid">
+    <div class="quote__aside">
+      <p class="eyebrow eyebrow--light">Acesso exclusivo</p>
+      <h2 class="h2">Área do <em>associado.</em></h2>
+      <p class="quote__lead">Consulte boletos, coberturas, documentos e situação cadastral no sistema oficial Kepler. Para obter o endereço de acesso, fale com nossa equipe.</p>
+      <a class="btn btn--gold" href="https://wa.me/5571981222290?text=Ol%C3%A1%21%20Gostaria%20do%20link%20da%20%C3%A1rea%20do%20associado." target="_blank" rel="noopener">Solicitar acesso ao portal <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="qform" id="regulamentos" style="min-height:0;gap:12px;scroll-margin-top:110px">
+      <p class="eyebrow eyebrow--light">Estatuto &amp; manuais</p>
+      <h3 style="font-size:1.7rem">Regulamentos e documentos</h3>
+      <p>Consulte os documentos da associação. Caso não consiga abrir algum arquivo, solicite uma cópia à equipe.</p>
+      <a class="btn btn--line" style="justify-content:space-between;text-align:left;height:auto;white-space:normal" href="https://visaobeneficios.com.br/wp-content/uploads/2022/10/MANUAL-CARRO-RESERVA.pdf" target="_blank" rel="noopener">Manual Carro Reserva <svg class="ic"><use href="#i-doc"/></svg></a>
+      <a class="btn btn--line" style="justify-content:space-between;text-align:left;height:auto;white-space:normal" href="https://visaobeneficios.com.br/wp-content/uploads/2022/12/Regulamento-Associado-alterado-teto-maximo-4.pdf" target="_blank" rel="noopener">Regulamento do Associado Visão Benefícios <svg class="ic"><use href="#i-doc"/></svg></a>
+      <a class="btn btn--line" style="justify-content:space-between;text-align:left;height:auto;white-space:normal" href="https://visaobeneficios.com.br/wp-content/uploads/2022/10/MANUAL-PROTECAO-VIDROS.pdf" target="_blank" rel="noopener">Manual Proteção Vidros <svg class="ic"><use href="#i-doc"/></svg></a>
+      <a class="btn btn--line" style="justify-content:space-between;text-align:left;height:auto;white-space:normal" href="https://visaobeneficios.com.br/wp-content/uploads/2022/10/REGULAMENTO-PLANO-ODONTOLOGICO.pdf" target="_blank" rel="noopener">Regulamento Plano Odontológico <svg class="ic"><use href="#i-doc"/></svg></a>
+      <a class="btn btn--line" style="height:auto;white-space:normal" href="mailto:sac@visaobeneficios.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20Regulamento%20Fundo%20DPA">Solicitar Regulamento Fundo DPA <svg class="ic"><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+</section>
+
 <footer class="footer" id="contato">
   <div class="wrap">
     <div class="footer__top">
@@ -540,6 +485,7 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
       </div>
       <nav class="footer__col" aria-label="Navegação do rodapé">
         <h3>Navegação</h3>
+        <a href="#associado">Área do associado</a><a href="#regulamentos">Regulamentos</a>
         <a href="#inicio">Início</a><a href="#beneficios">Benefícios</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre nós</a><a href="#duvidas">Dúvidas</a>
       </nav>
       <div class="footer__col">
@@ -558,7 +504,7 @@ setTimeout(function(){if(!window.gsap)d.classList.remove('anim')},2500);})(docum
     <div class="footer__bottom">
       <p>© <span data-year>2026</span> Visão Proteção Patrimonial · CNPJ 35.416.449/0001-10</p>
       <p><a href="privacidade.html">Política de privacidade</a> · Associação de proteção patrimonial mutualista: não é seguradora.</p>
-      <p class="footer__credit">Fotografias ilustrativas: Unsplash. Prévia de demonstração desenvolvida por <a href="https://codermundi.com.br" target="_blank" rel="noopener">CoderMundi</a>.</p>
+      <p class="footer__credit">Fotografias ilustrativas: Unsplash. Desenvolvido por <a href="https://codermundi.com.br" target="_blank" rel="noopener">CoderMundi</a>.</p>
     </div>
   </div>
 </footer>
